@@ -41,4 +41,7 @@ The expected result is an `orders-api` latency spike aligned with the 5xx spike,
 followed by a return to baseline.
 =======
 # splunk-sre-incident-monitoring
+
+![Splunk dashboard showing the orders API 5xx spike and p95 latency recovery](screenshots/api-reliability-dashboard.png)
+
 >>>>>>> f32d84752a0edcb8c13e62eadf4290e7a1e1d5f7
