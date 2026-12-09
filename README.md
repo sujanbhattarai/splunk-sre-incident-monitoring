@@ -40,7 +40,17 @@ Save as **p95 Latency by Service (ms)** using a line chart. Verification is pend
 The expected result is an `orders-api` latency spike aligned with the 5xx spike,
 followed by a return to baseline.
 =======
-# splunk-sre-incident-monitoring
+
+
+## Alert backtest
+
+The search flagged five-minute windows with at least 20 requests and an HTTP
+5xx rate of 5% or higher. In a historical backtest across 3,600 synthetic
+requests, it detected all three incident windows for `orders-api`. Each window
+had 30 failures out of 100 requests. The other two services stayed below
+the threshold.
+
+![Splunk alert backtest showing three orders-api windows at a 30% error rate](screenshots/alert-backtest.png)
 
 ![Splunk dashboard showing the orders API 5xx spike and p95 latency recovery](screenshots/api-reliability-dashboard.png)
 
