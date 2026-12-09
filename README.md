@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Splunk SRE Incident Monitoring Lab
 
 A local Splunk Enterprise lab for investigating a simulated production incident
@@ -38,3 +39,6 @@ index=main source="*sre-incident.jsonl"
 Save as **p95 Latency by Service (ms)** using a line chart. Verification is pending.
 The expected result is an `orders-api` latency spike aligned with the 5xx spike,
 followed by a return to baseline.
+=======
+# splunk-sre-incident-monitoring
+>>>>>>> f32d84752a0edcb8c13e62eadf4290e7a1e1d5f7
